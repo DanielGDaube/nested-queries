@@ -8,3 +8,6 @@ SELECT OrderID FROM orders WHERE OrderID IN
 
 SELECT CONCAT(FirstName, ' ', LastName) AS EmployeeName FROM employees WHERE EmployeeID = 
 (SELECT EmployeeID FROM orders WHERE OrderID = 10266);
+
+SELECT ContactName FROM customers WHERE CustomerID = 
+(SELECT CustomerID FROM orders WHERE OrderID = 10266);
