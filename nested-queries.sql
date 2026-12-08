@@ -5,3 +5,6 @@ SELECT OrderID, ShipName, ShipAddress FROM orders WHERE ShipVia = (SELECT Shippe
 SELECT OrderID FROM orders WHERE OrderID IN 
 (SELECT OrderID FROM `order details` WHERE ProductID = 
 (SELECT ProductID FROM products WHERE ProductName = "Sasquatch Ale"));
+
+SELECT CONCAT(FirstName, ' ', LastName) AS EmployeeName FROM employees WHERE EmployeeID = 
+(SELECT EmployeeID FROM orders WHERE OrderID = 10266);
